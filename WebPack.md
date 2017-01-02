@@ -24,12 +24,6 @@ module.exports = {
         about: './dist/about',
         contact: './dist/contact'
     }, 
-    // './src/main.js',
-    //output: { 
-      //  path: 'build',
-        //filename: 'bundle.js'
-    //},
-
     output: {
         path: path.join(__dirname,'build'),
         filename: '[name].bundle.js'
@@ -54,5 +48,4 @@ module.exports = {
               
         ] 
     } 
-      
 }`
