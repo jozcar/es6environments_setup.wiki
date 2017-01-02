@@ -12,3 +12,6 @@ Once webpack has been install on your local environment, and you have created yo
   npm i style-loader css-loader --save-dev, You also need to update the loaders: section in the module section on the    webpack.config.js
 
 - You can also use webpack to load images,the claim here, is that you would save trips to the server,to this you need to npm the following loaders as follow: npm i url-loader file-loader --save-dev 
+
+##Creating Code Splits in Webpack
+This is just a fancy name for managing multiple js files within your environment, typically almost all application development there will be a need to create many .js files for many pages, each page might have a unique .js file that might not be use on other pages, so it is wise to create multiple bundle files to handle this type of cases. All of this gets done on the webpack.config.js file.
