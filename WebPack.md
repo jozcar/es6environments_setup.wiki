@@ -6,4 +6,7 @@ Once webpack has been install on your local environment, and you have created yo
 - then on the terminal type the following: webpack main.js ./bundle.js  
 - the comment above tell webpack to grab the contents from main.js and create a bundle.js file with the content of main.js
 - If a file call bundle is created on your working directory then webpack has been install successfully.
- 
+
+##Things to Consider when using webpack
+- You can use a style-loader and css-loader to load css to your component.  if you do, just npm the as follow:
+  npm i style-loader css-loader --save-dev, You also need to update the loaders: section in the module section on the    webpack.config.js
