@@ -16,7 +16,8 @@ Once webpack has been install on your local environment, and you have created yo
 ##Creating Code Splits in Webpack
 This is just a fancy name for managing multiple js files within your environment, typically almost all application development there will be a need to create many .js files for many pages, each page might have a unique .js file that might not be use on other pages, so it is wise to create multiple bundle files to handle this type of cases. All of this gets done on the webpack.config.js file. below is an example of how the file would like.
 
-`var webpack = require('webpack');
+`
+var webpack = require('webpack');
 var path = require('path');
 
 module.exports = { 
