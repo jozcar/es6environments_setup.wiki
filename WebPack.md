@@ -10,3 +10,5 @@ Once webpack has been install on your local environment, and you have created yo
 ##Things to Consider when using webpack
 - You can use a style-loader and css-loader to load css to your component.  if you do, just npm the as follow:
   npm i style-loader css-loader --save-dev, You also need to update the loaders: section in the module section on the    webpack.config.js
+
+- You can also use webpack to load images,the claim here, is that you would save trips to the server,to this you need to npm the following loaders as follow: npm i url-loader file-loader --save-dev 
